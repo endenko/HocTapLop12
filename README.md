@@ -1,12 +1,12 @@
-# Learning Quizz · Phần Người 1
+# Learning Quizz · Học tập và kiểm tra Tin học THPT
 
-Website học tập Tin học THPT cho ba vai trò Admin, giáo viên và học sinh. Bản bàn giao xây từ nhánh nguồn `release/ict12-local-sync` trong ZIP và hướng dẫn phân công v2.0. Người 1 phụ trách nền tảng chung, quản trị và học tập. Người 2 ghép phần kiểm tra chính thức vào cùng ứng dụng.
+Website học tập Tin học THPT cho ba vai trò Admin, giáo viên và học sinh. Bản bàn giao xây từ nhánh nguồn `release/ict12-local-sync` trong ZIP và hướng dẫn phân công v2.0. Người 1 phụ trách nền tảng chung, quản trị và học tập. Phần Người 2 tích hợp quy trình kiểm tra chính thức trong cùng ứng dụng.
 
 ## Chạy bản demo trên Windows
 
 1. Nếu máy đã có Node.js, bạn có thể mở ngay demo. Demo đã được thử với Node 22, 24 và 26. Nhóm dùng Node 24.x khi phát triển và chạy bộ kiểm thử.
 2. Giải nén toàn bộ ZIP vào một thư mục. Mở thư mục có `package.json` trong VS Code.
-3. Nhấp đúp `mo-local.cmd` hoặc mở Terminal tại thư mục này và chạy `npm run demo`. Nếu PowerShell chặn npm.ps1, dùng `npm.cmd run demo`.
+3. Chạy `npm ci` nếu muốn chạy toàn bộ kiểm thử, sau đó nhấp đúp `mo-local.cmd` hoặc mở Terminal tại thư mục này và chạy `npm run demo`. Nếu PowerShell chặn npm.ps1, dùng `npm.cmd run demo`.
 4. Khi nhấp đúp, demo mở trình duyệt sau khi máy chủ khởi động. Bạn cũng có thể tự mở <http://127.0.0.1:38422>. Giữ cửa sổ Terminal mở trong lúc sử dụng. Nhấn Ctrl+C để dừng.
 
 Demo khởi động trực tiếp bằng Node. Dữ liệu mẫu và các thay đổi trong demo lưu ở `.local-demo/state-38422.json` trên máy. Khi khởi động lại cùng thư mục và cổng, tài khoản và bài làm đã tạo vẫn còn. Muốn thử lại từ đầu có thể giải nén ZIP sang thư mục mới. Để mở một demo riêng trên cổng khác, chạy `mo-local.cmd 38423`.
@@ -32,7 +32,14 @@ Họ tên,Tài khoản
 Nguyễn Minh An,minhan12b1
 ```
 
-**Bàn giao cho Người 2.** Chi tiết những file hai người ghép, dữ liệu truyền giữa các phần và các khoản mục cần chạy lại có ở [hướng dẫn triển khai](docs/IMPLEMENTATION_GUIDE.md) và [hợp đồng API](docs/API_CONTRACT.md). Các menu đề, phòng, báo cáo và tab kết quả kiểm tra sẽ nhận mô-đun của Người 2 khi được ghép. Người dùng có thể sử dụng đầy đủ phần học tập trong lúc đó.
+## Thử phần kiểm tra chính thức
+
+1. Đăng nhập `gv-demo`. Vào **Ngân hàng đề**, tải mẫu Word hoặc chọn tệp mẫu ở thư mục `public/assessment/templates`. Nhập tệp, xem lỗi hoặc chỉnh các câu, lưu bản nháp rồi **Phát hành**.
+2. Vào **Phòng kiểm tra**, chọn đề và lớp 12A1, đặt giờ Việt Nam, tạo phòng và ghi mã. Mở phòng chờ từ giờ đã đặt. Đăng nhập `hs01` và `hs02` trên hai hồ sơ trình duyệt, vào **Kiểm tra**, nhập mã và gửi yêu cầu.
+3. Tại **Theo dõi phòng**, duyệt học sinh và mở đề. Học sinh chọn đáp án, chờ xác nhận đã lưu, tải lại để tiếp tục. Giáo viên có thể bù giờ hoặc cho đổi máy có lý do.
+4. Giáo viên kết thúc phòng và mở **Báo cáo kiểm tra** để xem ma trận, tải XLSX, công bố điểm và chọn quyền xem đáp án. Học sinh vào **Kết quả → Kiểm tra chính thức** để xem điểm và năng lực.
+
+[Hướng dẫn triển khai](docs/IMPLEMENTATION_GUIDE.md) mô tả chỗ ghép mã nguồn. [Hợp đồng API](docs/API_CONTRACT.md) ghi dữ liệu truyền giữa các màn hình.
 
 ## Chạy kiểm thử
 
@@ -43,24 +50,11 @@ npm run test:assessment
 npm run test:browser
 ```
 
-- `npm test` kiểm tra 165 cấu hình đề gốc, sau đó chạy test Người 1 trong `tests/final`. Bài test migration dùng PostgreSQL nhúng PGlite trong bộ nhớ, với các quyền DB của môi trường kiểm thử.
+- `npm test` kiểm tra 165 cấu hình đề gốc, sau đó chạy test tích hợp hai phần trong `tests/final`. Bài test migration dùng PostgreSQL nhúng PGlite trong bộ nhớ, với các quyền DB của môi trường kiểm thử.
 - `npm run test:assessment` chạy bộ hồi quy thống kê có sẵn từ ZIP.
-- `npm run test:browser` tự mở một máy chủ tạm và trình duyệt cục bộ. Trên Windows, test tìm Chrome hoặc Edge. Có thể đặt biến `LQ_BROWSER` bằng đường dẫn đến file chạy trình duyệt. Demo thường ngày chỉ cần `npm run demo`.
+- `npm run test:browser` tự mở một máy chủ tạm và trình duyệt cục bộ. Trên Windows, test tìm Chrome hoặc Edge. Có thể đặt biến `LQ_BROWSER` bằng đường dẫn đến file chạy trình duyệt. Bộ kiểm tra trình duyệt đi cả luồng nhập Word, phòng thi và công bố.
 - [Thiết kế và yêu cầu Người 1](DESIGN.md) mô tả nghiệp vụ. [Release notes](RELEASE_NOTES.md) ghi kết quả đã kiểm tra và phần cần nghiệm thu khi ghép hai người.
 
-## Kết nối Supabase kiểm thử
+## Kết nối Supabase
 
-**Nếu đã có bản ICT12 v5 trên cơ sở dữ liệu thử nghiệm**, chạy `migrations/v6-final.sql` trong SQL Editor. Giữ `SUPABASE_URL`, `SUPABASE_KEY` và `DB_SECRET` hiện dùng cho môi trường đó. V6 bổ sung RPC ghi có kiểm tra phạm vi và giữ các phiên bản bản ghi hiện tại.
-
-**Nếu khởi tạo một Supabase test trống**, chạy từng file trong SQL Editor theo đúng thứ tự.
-
-1. `migrations/bootstrap-empty-test.sql`
-2. `migrations/v3-teacher.sql`
-3. `migrations/v3-teacher-2.sql`
-4. `migrations/v4-learning.sql`
-5. `migrations/v5-class-access.sql`
-6. `migrations/v6-final.sql`
-
-Sau đó chạy `npm run setup:test-db` trên máy cá nhân. Công cụ tạo thư mục `.local-setup`. Chạy nội dung `seed.sql` vừa tạo trong SQL Editor của dự án test. Sao chép `server.env` thành `.env` ở thư mục chứa `package.json`, điền `SUPABASE_URL` và khóa `anon` của dự án test vào `SUPABASE_KEY`. Mật khẩu ban đầu của `qtv-test` nằm trong `.local-setup/admin.txt`. Các file chứa thông tin đăng nhập được loại khỏi Git.
-
-Chạy `npm run dev` và mở <http://127.0.0.1:3000>. Đăng nhập bằng tài khoản quản trị của DB test. Chế độ demo có kho dữ liệu riêng. Đối với triển khai HTTPS có biến môi trường ở máy chủ, entrypoint là `npm start`.
+Xem [hướng dẫn cài và nghiệm thu Supabase](docs/SUPABASE.md) để chọn đúng migration cho DB mới, ICT12 v5 hoặc Learning Quizz Người 1 v6. Tài liệu có bước tạo Admin test, cấu hình máy chủ, triển khai HTTPS và kiểm tra ghi đọc theo từng vai trò.

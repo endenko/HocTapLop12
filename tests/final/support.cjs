@@ -3,9 +3,9 @@ const assert=require('node:assert/strict');
 const {once}=require('node:events');
 const {fixtures,localDatabase,password}=require('../demo-fixtures.cjs');
 const {createServer}=require('../../server');
-async function app(t,seed=fixtures(),options={assessment:{}}) {
+async function app(t,seed=fixtures(),options={assessment:{}},adapter) {
   process.env.LOCAL_DEV='1';
-  const db=localDatabase(seed),server=createServer(db,options);
+  const db=adapter??localDatabase(seed),server=createServer(db,options);
   server.listen(0,'127.0.0.1');await once(server,'listening');
   t.after(() => new Promise(resolve => {server.close(resolve);server.closeAllConnections();}));
   const base='http://127.0.0.1:'+server.address().port;

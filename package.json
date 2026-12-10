@@ -1,7 +1,7 @@
 {
   "name": "ict12-platform",
   "private": true,
-  "version": "1.0.0-p1.1",
+  "version": "1.0.0",
   "scripts": {
     "start": "node server.js",
     "dev": "node dev.js",
@@ -12,9 +12,11 @@
     "test:browser": "node tests/final/browser-smoke.cjs",
     "setup:test-db": "node scripts/init-test-db.cjs"
   },
-  "engines": {"node": "24.x"},
+  "engines": {
+    "node": "24.x"
+  },
   "dependencies": {
-    "adm-zip": "0.5.18",
+    "adm-zip": "0.6.1",
     "fast-xml-parser": "5.12.1"
   },
   "devDependencies": {

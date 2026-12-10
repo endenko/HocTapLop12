@@ -1,4 +1,4 @@
-# Bàn giao mã nguồn · Người 1
+# Bàn giao mã nguồn · Learning Quizz
 
 ## Đọc và sửa ở đâu
 
@@ -19,9 +19,9 @@ Hai nhóm mã công việc dưới đây theo các mục 04–05 của tài li�
 
 Tên file rút gọn trong cùng một ô bảng dùng cùng thư mục với đường dẫn ngay trước nó.
 
-## Ghép phần Người 2
+## Cách hai phần đã ghép
 
-1. Dùng gói này làm cùng một mốc xuất phát. Người 1 đưa nguồn lên nhánh tích hợp của nhóm. Người 2 tách nhánh từ cùng commit và thêm file của mình trong `lib/shared`, `lib/assessment`, `public/assessment` và test riêng.
+1. Phân hệ kiểm tra nằm trong `lib/shared`, `lib/assessment`, `public/assessment` và các test ở `tests/final`. Cài migration v7 sau v6 theo [hướng dẫn Supabase](SUPABASE.md).
 2. Backend đọc `lib/assessment/actions.js` khi file tồn tại. Export `{actions:{getExamSummary: handler, ...}}`. Mỗi `handler(ctx)` nhận `{user,data,db,now,session}`. `user` do server xác thực. Chỉ trả các trường giao diện được phép xem. Tên action trùng sẽ báo lỗi khi khởi động.
 3. Với dữ liệu dùng chung, gọi `repository(ctx.db)` từ `lib/core/repository.js`. `scopedPut(ctx.user,collection,doc,version)` kiểm quyền chủ sở hữu và phiên bản trong DB. Ghi mới dùng `null`, cập nhật dùng phiên bản đã đọc. RPC nhận `mode: "official"` cho lượt thi và `mode: "practice"` cho lượt luyện. Bộ đọc chuyển `assignmentId` sang `roomId`, `customExam` sang `examSnapshot` và thời gian ISO sang mili giây trên bản đọc.
 4. Frontend kiểm danh sách file của Người 2 khi lấy `me` và tự nạp các file đã có. Danh sách nhận diện gồm `charts.js`, `official-results.js`, `teacher-exams.js`, `teacher-rooms.js`, `teacher-monitor.js`, `teacher-reports.js`, `student-exams.js`, `student-attempt.js` và `assessment.css`. Mẫu Word phục vụ tại `/assessment/templates/exam-template.docx` sau khi Người 2 thêm file.
@@ -33,7 +33,7 @@ Tên file rút gọn trong cùng một ô bảng dùng cùng thư mục với đ
 - `lib/shared/question-schema.js` export `normalizeQuestion(raw)`. ID câu và giá trị phương án gốc được giữ để mở lại cùng lượt.
 - `lib/shared/grading.js` export `grade({questions,answers})` trả `{score,raw,max,units}`. Luyện tập hiển thị `raw / max × 10`. Mỗi unit có `questionId`, `lesson`, `topic`, `level`, `competency`, `correct`, `selected`, `answer` và `label` khi là đúng/sai.
 - `lib/shared/analytics.js` export `latestPractice(attempts)` trả mảng lượt theo bài, `aggregate(units)` trả `{levels,competencies,matrix,...}` và `suggestReview(units)` trả mảng `{lessonId,title,wrong}`. Các ô thống kê có `correct`, `total`. Ma trận truy cập theo `matrix[competency][level]`.
-- Trước khi có ba module trên, phần Người 1 sử dụng bộ quy đổi/chấm/thống kê cho luyện tập trong `catalog.js` và `practice.js`. Mã đề thi, trình nhập Word và chấm bài thi chính thức thuộc Người 2.
+- Phần luyện tập gọi trực tiếp các module dùng chung. Dữ liệu luyện cũ được đọc qua adapter tương thích.
 
 ## Kiểm thử và thay đổi hợp đồng
 
