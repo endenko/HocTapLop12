@@ -38,3 +38,19 @@
   .assessment-bar {grid-template-columns:7ch minmax(32px,1fr);gap:4px 10px}
   .assessment-bar strong {grid-column:2;text-align:left;font-size:.85rem}
 }
+
+.assessment-result-filter {background:var(--paper); border:1px solid var(--line);border-radius:10px;padding:0 12px}
+.assessment-result-filter form {padding:1px 0 12px}
+.assessment-result-actions {display:flex;flex:none;align-items:center;gap:12px}
+.assessment-result-actions .assessment-score {color:var(--brand-2);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:19px}
+.assessment-result-row h3 {line-height:1.4}
+.assessment-attempt .assessment-clock {min-width:5ch;text-align:center;background:var(--tint);border-radius:8px;padding:2px 8px}
+.assessment-attempt .assessment-clock[data-urgent="true"] {background:#fff2f2}
+@media(max-width:490px) {
+  .assessment-result-row {align-items:flex-start}
+  .assessment-result-actions {flex-direction:column;align-items:flex-end;gap:5px}
+  .assessment-result-actions .btn {padding-inline:10px}
+}
+
+.assessment-matrix table {min-width:345px}
+.assessment-matrix > .hint {margin-top:8px}

@@ -10,7 +10,8 @@
     "test:assessment": "node --test --test-isolation=none tests/assessment.js",
     "test:p1": "node --test tests/final/*.test.js",
     "test:browser": "node tests/final/browser-smoke.cjs",
-    "setup:test-db": "node scripts/init-test-db.cjs"
+    "setup:test-db": "node scripts/init-test-db.cjs",
+    "test:supabase": "node scripts/test-supabase.cjs"
   },
   "engines": {
     "node": "24.x"

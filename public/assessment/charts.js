@@ -31,8 +31,10 @@
     root.replaceChildren(canvas);
   }
   function renderMatrix(root,assessment) {
-    root.replaceChildren(table(['Năng lực','Tổng','Nhận biết','Thông hiểu','Vận dụng'],
-      keys.map(key=>[key,reportCell(assessment.competencies?.[key]),...levels.map(level=>reportCell(assessment.matrix?.[key]?.[level]))])));
+    root.classList.add('assessment-matrix');
+    root.replaceChildren(table(['Năng lực','Tổng','NB','TH','VD'],
+      keys.map(key=>[key,reportCell(assessment.competencies?.[key]),...levels.map(level=>reportCell(assessment.matrix?.[key]?.[level]))])),
+      el('p',{class:'hint'},'NB: Nhận biết · TH: Thông hiểu · VD: Vận dụng'));
   }
   const badge=key=>el('span',{class:'assessment-status','data-status':key},status[key]??key);
   function chartGroup(stats) {

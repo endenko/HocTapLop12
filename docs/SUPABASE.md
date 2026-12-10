@@ -47,6 +47,8 @@ Xem vị trí Project URL và API key trong [tài liệu Supabase](https://supab
 
 Các test tự động chạy cùng luồng Node trực tiếp qua PostgreSQL nhúng và các RPC cài từ migration thật. Supabase Cloud còn có tầng HTTPS và PostgREST. Quy trình trên xác nhận tầng đó với dự án triển khai thực tế.
 
+Để chạy cùng kịch bản kiểm thử tự động qua Supabase Cloud, cấu hình ba biến máy chủ trong `.env` rồi chạy `npm run test:supabase`. Kịch bản dùng tài khoản Admin thử nghiệm từ `.local-setup/admin.txt`. Nếu đã đổi mật khẩu Admin, đặt `LQ_CLOUD_ADMIN` và `LQ_CLOUD_ADMIN_PASSWORD` trong tệp cấu hình cục bộ. Lần chạy tạo hai lớp thử, hai giáo viên và ba học sinh với tên riêng. Tài khoản thử được lưu trong `.local-setup/cloud-smoke-*.json` để mở trên trình duyệt. Hãy chạy kịch bản trên dự án test vì dữ liệu thực hành được giữ lại để đối chiếu.
+
 ## Trạng thái và dữ liệu kiểm tra
 
 - `exams` giữ câu hỏi và đáp án của bản hiện tại, `examVersion` tăng khi sửa nội dung. Bản phát hành có tổng 10 điểm. Phòng giữ bản chụp đề đã chọn và chỉ cập nhật nó theo xác nhận của giáo viên trước khi mở đề.

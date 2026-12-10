@@ -47,7 +47,7 @@
   }
   function table(head,rows,empty='Chưa có dữ liệu.') {
     if (!rows.length) return el('p',{class:'empty'},empty);
-    return el('div',{class:'table-wrap'},el('table',{},el('thead',{},el('tr',{},head.map(h => el('th',{scope:'col'},h)))),
+    return el('div',{class:'table-wrap',tabindex:0,role:'region','aria-label':'Bảng '+head[0]},el('table',{},el('thead',{},el('tr',{},head.map(h => el('th',{scope:'col'},h)))),
       el('tbody',{},rows.map(row => el('tr',{},row.map(cell => el('td',{},cell ?? '—')))))));
   }
   const card=(title,...children) => el('section',{class:'card stack'},title && el('h2',{},title),children);

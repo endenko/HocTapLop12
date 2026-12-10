@@ -2,18 +2,26 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {app,fixtures}=require('./support.cjs');
 const {postgres}=require('./postgres-support.cjs');
-for (const backend of ['Demo','PostgreSQL']) test(backend+' · Nhập/chia sẻ, hai HS làm, xử lý sự cố và công bố',async t=>{
-  const seed=fixtures();
-  const adapter=backend==='PostgreSQL'?(await postgres(t,seed)).db:undefined;
-  const {login,call}=await app(t,seed,{},adapter);
-  const [owner,teacher,hs1,hs2,other]=await Promise.all(['gv-hai','gv-demo','hs01','hs02','hs10'].map(id=>login(id)));
+const {createCloudFixtures}=require('./cloud-fixtures.cjs');
+const {db:cloudDb}=require('../../lib/db');
+const backends=process.env.LQ_CLOUD_TEST==='1'?['Supabase Cloud']:['Demo','PostgreSQL'];
+for (const backend of backends) test(backend+' · Nhập/chia sẻ, hai HS làm, xử lý sự cố và công bố',async t=>{
+  const cloud=backend==='Supabase Cloud';
+  const seed=cloud?{}:fixtures();
+  const adapter=cloud?cloudDb:backend==='PostgreSQL'?(await postgres(t,seed)).db:undefined;
+  const instance=await app(t,seed,{},adapter);
+  const {call,login}=instance;
+  const {ids,classId,credentials}=cloud?await createCloudFixtures(instance):
+    {ids:['gv-hai','gv-demo','hs01','hs02','hs10'],classId:'c12',credentials:{}};
+  const [,teacherId,hs1Id,hs2Id]=ids;
+  const [owner,teacher,hs1,hs2,other]=await Promise.all(ids.map(id=>login(id,credentials[id])));
   const imported=await call(owner,'importExamWord',{fileName:'mau.docx',fileBase64:fs.readFileSync('public/assessment/templates/exam-template.docx').toString('base64')});
   assert.equal(imported.valid,true);
   let {exam}=await call(owner,'saveExam',{title:'Kiểm tra SQL',grade:12,kind:'official',questions:imported.questions});
   ({exam}=await call(owner,'publishExam',{examId:exam.id,version:exam.version}));
-  await call(owner,'shareExam',{examId:exam.id,teacherIds:['gv-demo']});
+  await call(owner,'shareExam',{examId:exam.id,teacherIds:[teacherId]});
   const now=Date.now();
-  const config={examId:exam.id,classId:'c12',waitingAt:now-5000,startsAt:now-1000,durationMinutes:30,shuffleOptions:true,shuffleQuestions:true};
+  const config={examId:exam.id,classId,waitingAt:now-5000,startsAt:now-1000,durationMinutes:30,shuffleOptions:true,shuffleQuestions:true};
   await call(owner,'createExamRoom',config,403);
   const {room,joinCode}=await call(teacher,'createExamRoom',config);
   const roomId=room.id;
@@ -22,10 +30,10 @@ for (const backend of ['Demo','PostgreSQL']) test(backend+' · Nhập/chia sẻ,
   await call(other,'joinExamRoom',{code:joinCode},404);
   await call(hs1,'joinExamRoom',{code:'INEXISTENT'},404);
   for (const hs of [hs1,hs2]) assert.equal((await call(hs,'joinExamRoom',{code:joinCode})).approvalStatus,'pending');
-  await call(teacher,'approveStudent',{roomId,userId:'hs01'});
+  await call(teacher,'approveStudent',{roomId,userId:hs1Id});
   await call(teacher,'startRoom',{roomId});
   await call(hs2,'startExam',{roomId},403);
-  await call(teacher,'approveStudent',{roomId,userId:'hs02'});
+  await call(teacher,'approveStudent',{roomId,userId:hs2Id});
   const edited=imported.questions.map((q,i)=>i===0?{...q,answer:0}:q);
   ({exam}=await call(owner,'saveExam',{examId:exam.id,title:'Kiểm tra SQL v2',grade:12,kind:'official',questions:edited,version:exam.version+1}));
   await call(owner,'shareExam',{examId:exam.id,teacherIds:[]});
@@ -38,10 +46,10 @@ for (const backend of ['Demo','PostgreSQL']) test(backend+' · Nhập/chia sẻ,
   await call(hs1,'saveAnswer',{attemptId,questionId:'i-1',value:0,revision:attempt.revision},409);
   assert.ok(ack.revision>attempt.revision);
   await call(hs1,'reportViolation',{attemptId,type:'visibility'});
-  await call(teacher,'extendAttempt',{roomId,userId:'hs01',minutes:5,reason:'Mất điện'});
-  await call(teacher,'transferSession',{roomId,userId:'hs01',reason:'Đổi máy'});
+  await call(teacher,'extendAttempt',{roomId,userId:hs1Id,minutes:5,reason:'Mất điện'});
+  await call(teacher,'transferSession',{roomId,userId:hs1Id,reason:'Đổi máy'});
   await call(hs1,'resumeExam',{attemptId},409);
-  const newDevice=await login('hs01');
+  const newDevice=await login(hs1Id,credentials[hs1Id]);
   assert.equal((await call(newDevice,'resumeExam',{attemptId})).answers['i-1'],1);
   assert.deepEqual(await call(newDevice,'submitExam',{attemptId}),{submitted:true});
   assert.deepEqual(await call(newDevice,'submitExam',{attemptId}),{submitted:true});
@@ -59,4 +67,19 @@ for (const backend of ['Demo','PostgreSQL']) test(backend+' · Nhập/chia sẻ,
   await call(owner,'getExamReport',{roomId},403);
   const {base64}=await call(teacher,'exportExamReport',{roomId});
   assert.equal(Buffer.from(base64,'base64').subarray(0,2).toString(),'PK');
+  const {material}=await call(teacher,'materialSave',{classId,lessonId:1,title:'Học liệu kiểm thử',body:'Luyện tập sau kiểm tra.'});
+  assert.ok((await call(newDevice,'getLesson',{grade:12,lessonId:1})).materials.some(m=>m.id===material.id));
+  await call(newDevice,'markLessonRead',{grade:12,lessonId:1});
+  assert.ok((await call(newDevice,'getLessons',{grade:12})).lessons.find(l=>l.id===1).read);
+  const practice=await call(newDevice,'startPractice',{grade:12,lessonId:1});
+  const practiceQuestion=practice.questions.find(q=>q.type==='mcq');
+  await call(newDevice,'savePracticeAnswer',{attemptId:practice.attemptId,questionId:practiceQuestion.id,value:0,revision:practice.revision});
+  const practiced=await call(newDevice,'submitPractice',{attemptId:practice.attemptId});
+  assert.ok(Number.isFinite(practiced.result.score));
+  const history=await call(newDevice,'getPracticeResults',{grade:12});
+  assert.ok(history.attempts.some(row=>row.id===practice.attemptId));
+  assert.ok(!history.attempts.some(row=>row.id===attemptId));
+  const official=await call(newDevice,'getMyOfficialResults',{from:now-60000,to:now+60000});
+  assert.deepEqual(official.results.map(row=>row.id),[attemptId]);
+
 });

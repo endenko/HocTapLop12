@@ -29,4 +29,4 @@ Lịch sử hiển thị mọi lượt cá nhân. Điểm trung bình và thốn
 
 ## Phạm vi tích hợp
 
-Người 1 đăng ký 4 menu Admin, 3 menu giáo viên về quản lý/học liệu và 4 menu học sinh về học tập. Khung cũng có 4 menu thi của Người 2, trang tài khoản và đăng xuất. Nghiệm thu phòng thi thực, công bố điểm và thống kê học kỳ được thực hiện sau khi ghép phần Người 2.
+Người 1 đăng ký 4 menu Admin, 3 menu giáo viên về quản lý/học liệu và 4 menu học sinh về học tập. Khung cũng có 4 menu thi của Người 2, trang tài khoản và đăng xuất. Phòng kiểm tra, báo cáo và kết quả đã dùng cùng điều hướng, kiểu chữ, trạng thái và thành phần với khu vực học tập. Trang tổng quan đưa việc học tiếp, lịch kiểm tra và kết quả đã công bố đến cùng một chỗ.
