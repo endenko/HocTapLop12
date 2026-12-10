@@ -27,7 +27,7 @@
     const form=ui.form('Đăng nhập',async data => {await LQ.api('login',data);await boot();},
       ui.field('Tên đăng nhập',ui.input('username',{required:true,autocomplete:'username'})),
       ui.field('Mật khẩu',ui.input('password',{required:true,type:'password',autocomplete:'current-password'})));
-    const art=el('div',{class:'login-art'},LQ.brand(),el('img',{class:'hero',src:'/ict12-study-hero.webp',alt:''}),el('h2',{},'Học tập và luyện tập Tin học THPT'));
+    const art=el('div',{class:'login-art'},LQ.brand(),el('img',{class:'hero',src:'/ict12-study-hero.webp',alt:''}),el('h2',{},'Học tập và kiểm tra Tin học lớp 10–12'));
     const right=el('section',{class:'login-form stack'},el('h1',{},'Đăng nhập'),el('p',{class:'muted'},'Sử dụng tài khoản do nhà trường cấp.'),form);
     document.getElementById('app').replaceChildren(el('main',{class:'login-wrap'},el('div',{class:'login-panel'},art,right)));
   }

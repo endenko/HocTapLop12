@@ -34,7 +34,8 @@
     function editor(exam={},imported=null) {
       let questions=structuredClone(exam.questions??imported?.questions??[]);
       const title=input('title',{required:true,maxlength:150,value:exam.title??''});
-      const grade=ui.select('grade',[[10,'Khối 10'],[11,'Khối 11'],[12,'Khối 12']],exam.grade??12);
+      const grade=ui.select('grade',[['','Chọn khối'],[10,'Khối 10'],[11,'Khối 11'],[12,'Khối 12']],exam.grade??'');
+      grade.required=true;
       const list=el('div',{class:'stack'}),totals=el('p',{class:'hint',role:'status'});
       const errors=imported?.errors?.length?card('Lỗi cần sửa',table(['Phần','Câu','Ý','Đoạn Word','Thông báo'],
         imported.errors.map(e=>[e.section,e.question,e.label,e.paragraph,e.message]))):null;

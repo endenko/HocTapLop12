@@ -75,12 +75,14 @@ function executable() {
     await teacher.getByLabel('Đề Word (.docx)').setInputFiles(path.join(__dirname,'../../public/assessment/templates/exam-template.docx'));
     await teacher.getByRole('button',{name:'Đọc đề Word'}).click();
     await teacher.getByLabel('Tên đề').fill('Kiểm tra trình duyệt');
+    await teacher.getByLabel(/^Khối/).selectOption('12');
     await teacher.getByRole('button',{name:'Lưu đề',exact:true}).click();
     await teacher.getByRole('button',{name:'Phát hành',exact:true}).click();
     await route(teacher,'Phòng kiểm tra');
     const tzLocal=(ms)=>new Date(ms+7*3600000).toISOString().slice(0,16);
     await teacher.getByLabel('Giờ mở chờ (VN)').fill(tzLocal(Date.now()-120000));
     await teacher.getByLabel('Giờ bắt đầu (VN)').fill(tzLocal(Date.now()-60000));
+    assert.deepEqual(await teacher.getByLabel('Lớp dự thi').locator('option').allTextContents(),['12A1','12B3']);
     await teacher.getByLabel('Lớp dự thi').selectOption('c12');
     await teacher.getByRole('button',{name:'Tạo phòng',exact:true}).click();
     const joinCode=await teacher.locator('.assessment-code').textContent();

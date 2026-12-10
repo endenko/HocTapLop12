@@ -1,6 +1,6 @@
 # Learning Quizz · Học tập và kiểm tra Tin học THPT
 
-Website học tập Tin học THPT cho ba vai trò Admin, giáo viên và học sinh. Bản bàn giao xây từ nhánh nguồn `release/ict12-local-sync` trong ZIP và hướng dẫn phân công v2.0. Người 1 phụ trách nền tảng chung, quản trị và học tập. Phần Người 2 tích hợp quy trình kiểm tra chính thức trong cùng ứng dụng.
+Website học tập và kiểm tra Tin học lớp 10–12 cho ba vai trò Admin, giáo viên và học sinh. Danh mục bám theo 34 bài Tin học 10, 31 bài Tin học 11 và 28 bài Tin học 12 của bộ Kết nối tri thức với cuộc sống. Lớp 11 và 12 theo định hướng Tin học ứng dụng. Bản bàn giao xây từ nhánh nguồn `release/ict12-local-sync` trong ZIP và hướng dẫn phân công v2.0. Người 1 phụ trách nền tảng chung, quản trị và học tập. Phần Người 2 tích hợp quy trình kiểm tra chính thức trong cùng ứng dụng.
 
 ## Chạy bản demo trên Windows
 
@@ -34,8 +34,8 @@ Nguyễn Minh An,minhan12b1
 
 ## Thử phần kiểm tra chính thức
 
-1. Đăng nhập `gv-demo`. Vào **Ngân hàng đề**, tải mẫu Word hoặc chọn tệp mẫu ở thư mục `public/assessment/templates`. Nhập tệp, xem lỗi hoặc chỉnh các câu, lưu bản nháp rồi **Phát hành**.
-2. Vào **Phòng kiểm tra**, chọn đề và lớp 12A1, đặt giờ Việt Nam, tạo phòng và ghi mã. Mở phòng chờ từ giờ đã đặt. Đăng nhập `hs01` và `hs02` trên hai hồ sơ trình duyệt, vào **Kiểm tra**, nhập mã và gửi yêu cầu.
+1. Đăng nhập `gv-demo`. Vào **Ngân hàng đề**, tải mẫu Word hoặc chọn tệp mẫu ở thư mục `public/assessment/templates`. Nhập tệp, chọn khối 10, 11 hoặc 12 theo nội dung đề, xem lỗi, chỉnh các câu rồi lưu và **Phát hành**.
+2. Vào **Phòng kiểm tra**, chọn đề và lớp cùng khối, ví dụ 12A1, đặt giờ Việt Nam, tạo phòng và ghi mã. Mở phòng chờ từ giờ đã đặt. Đăng nhập `hs01` và `hs02` trên hai hồ sơ trình duyệt, vào **Kiểm tra**, nhập mã và gửi yêu cầu.
 3. Tại **Theo dõi phòng**, duyệt học sinh và mở đề. Học sinh chọn đáp án, chờ xác nhận đã lưu, tải lại để tiếp tục. Giáo viên có thể bù giờ hoặc cho đổi máy có lý do.
 4. Giáo viên kết thúc phòng và mở **Báo cáo kiểm tra** để xem ma trận, tải XLSX, công bố điểm và chọn quyền xem đáp án. Học sinh vào **Kết quả → Kiểm tra chính thức** để xem điểm và năng lực.
 

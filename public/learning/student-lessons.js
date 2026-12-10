@@ -25,7 +25,8 @@
       const list=lessons.filter(l => !params.topic || params.topic===l.topic).map(l => el('a',{class:'lesson-row',href:'#lessons?lessonId='+l.id},
         el('div',{},el('small',{class:'muted'},'Bài '+l.number+' · Chủ đề '+l.topic),el('h3',{},l.title)),
         el('span',{class:'badge'},l.read?'Đã học':'Mở bài')));
-      root.replaceChildren(card('Tin học '+grade,ui.field('Lọc theo chủ đề',filter),el('div',{class:'lesson-list'},list)));return;
+      const edition=grade===10?'Kết nối tri thức với cuộc sống':'Kết nối tri thức với cuộc sống · Định hướng Tin học ứng dụng';
+      root.replaceChildren(card('Tin học '+grade,el('p',{class:'muted'},edition),ui.field('Lọc theo chủ đề',filter),el('div',{class:'lesson-list'},list)));return;
     }
     const {lesson,theory,materials}=await api('getLesson',{grade,lessonId:params.lessonId});
     const read=lessons.find(l => l.id===lesson.id)?.read;
