@@ -36,7 +36,8 @@ for (const backend of backends) test(backend+' · Nhập/chia sẻ, hai HS làm,
     await call(teacher,'openWaiting',{roomId});
     await call(other,'joinExamRoom',{code:joinCode},404);
     await call(hs1,'joinExamRoom',{code:'INEXISTENT'},404);
-    for (const hs of [hs1,hs2]) assert.equal((await call(hs,'joinExamRoom',{code:joinCode})).approvalStatus,'pending');
+    const requests=await Promise.all([hs1,hs2].map(hs=>call(hs,'joinExamRoom',{code:joinCode})));
+    assert.deepEqual(requests.map(r=>r.approvalStatus),['pending','pending']);
     await call(teacher,'approveStudent',{roomId,userId:hs1Id});
     await call(teacher,'startRoom',{roomId});
     await call(hs2,'startExam',{roomId},403);
