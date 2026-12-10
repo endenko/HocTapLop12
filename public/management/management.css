@@ -1,0 +1,4 @@
+.management-page .table-wrap td:first-child{font-weight:600}
+.management-page .card form{max-width:720px}
+.management-page .card>h2{margin-bottom:0}
+.management-page code{font-family:ui-monospace,monospace}

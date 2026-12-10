@@ -1,0 +1,24 @@
+{
+  "name": "ict12-platform",
+  "private": true,
+  "version": "1.0.0-p1.1",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node dev.js",
+    "demo": "node tests/studio-demo.cjs",
+    "test": "node tests/unit.js && node --test tests/final/*.test.js",
+    "test:assessment": "node --test --test-isolation=none tests/assessment.js",
+    "test:p1": "node --test tests/final/*.test.js",
+    "test:browser": "node tests/final/browser-smoke.cjs",
+    "setup:test-db": "node scripts/init-test-db.cjs"
+  },
+  "engines": {"node": "24.x"},
+  "dependencies": {
+    "adm-zip": "0.5.18",
+    "fast-xml-parser": "5.12.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "playwright-core": "1.62.1"
+  }
+}

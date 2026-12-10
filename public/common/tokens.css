@@ -1,0 +1,8 @@
+@font-face{font-family:Be Vietnam Pro;src:url('/fonts/BeVietnamPro-Regular.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Be Vietnam Pro;src:url('/fonts/BeVietnamPro-SemiBold.woff') format('woff');font-weight:600;font-display:swap}
+@font-face{font-family:Be Vietnam Pro;src:url('/fonts/BeVietnamPro-Bold.woff') format('woff');font-weight:700;font-display:swap}
+:root{--brand:#1763BC;--brand-2:#124D94;--sidebar:#172D49;--paper:#F6F9FF;--surface:#FFFFFF;--line:#D6DFE9;--muted:#4D5D6F;--good:#15803D;--danger:#B91C1C;--warn:#B45309;--ink:#182D46;--tint:#e9f2ff;--radius:12px;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;font:400 15px/1.62 'Be Vietnam Pro',Arial,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,p{margin:0}h1{font-size:28px;line-height:1.3;letter-spacing:-.8px}h2{font-size:18px;line-height:1.4}h3{font-size:16px}button,input,select,textarea{font:inherit}
+button,a,input,select,textarea{touch-action:manipulation}button,a{cursor:pointer}a{color:var(--brand-2)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #4983cf;outline-offset:3px}
+[hidden]{display:none!important}

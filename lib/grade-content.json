@@ -1,0 +1,1111 @@
+{
+  "10": [
+    {
+      "title": "Thông tin và xử lí thông tin",
+      "facts": [
+        [
+          "Dữ liệu",
+          "Giá trị được ghi lại để máy có thể lưu và xử lí, chẳng hạn 31, 32, 30."
+        ],
+        [
+          "Thông tin",
+          "Ý nghĩa rút ra từ dữ liệu, chẳng hạn nhiệt độ hôm nay thấp hơn hôm qua."
+        ],
+        [
+          "Xử lí",
+          "Biến đổi dữ liệu, ví dụ tính trung bình ba số đo rồi đưa kết quả ra màn hình."
+        ]
+      ]
+    },
+    {
+      "title": "Thiết bị thông minh và vai trò của tin học",
+      "facts": [
+        [
+          "Cảm biến",
+          "Thành phần thu nhận đại lượng môi trường, ví dụ đo độ ẩm đất."
+        ],
+        [
+          "Tự động hóa",
+          "Thực hiện công việc theo quy tắc mà không cần thao tác tay ở mỗi lần."
+        ],
+        [
+          "Internet vạn vật",
+          "Hệ thống thiết bị kết nối để trao đổi dữ liệu, ví dụ cảm biến gửi số đo cho bộ điều khiển."
+        ]
+      ]
+    },
+    {
+      "title": "Kiểu dữ liệu và dữ liệu văn bản",
+      "facts": [
+        [
+          "Unicode",
+          "Chuẩn gán mã cho kí tự của nhiều hệ chữ, trong đó có chữ tiếng Việt."
+        ],
+        [
+          "UTF-8",
+          "Cách biểu diễn mã kí tự bằng số byte thay đổi theo kí tự."
+        ],
+        [
+          "Kiểu dữ liệu",
+          "Quy định cách diễn giải giá trị và những phép toán có thể dùng với giá trị ấy."
+        ]
+      ]
+    },
+    {
+      "title": "Số nguyên và hệ nhị phân",
+      "facts": [
+        [
+          "Bit",
+          "Đơn vị có hai giá trị 0 và 1."
+        ],
+        [
+          "Trọng số nhị phân",
+          "Từ phải sang trái, các vị trí của số nguyên không dấu có trọng số 1, 2, 4, 8, ..."
+        ],
+        [
+          "Byte",
+          "Nhóm tám bit, biểu diễn được 256 mẫu bit khác nhau."
+        ]
+      ]
+    },
+    {
+      "title": "Dữ liệu lôgic",
+      "facts": [
+        [
+          "Phép AND",
+          "Kết quả đúng chỉ khi cả hai toán hạng đều đúng."
+        ],
+        [
+          "Phép OR",
+          "Kết quả đúng khi có ít nhất một toán hạng đúng."
+        ],
+        [
+          "Phép NOT",
+          "Đảo một giá trị đúng thành sai hoặc sai thành đúng."
+        ]
+      ]
+    },
+    {
+      "title": "Biểu diễn âm thanh và hình ảnh",
+      "facts": [
+        [
+          "Điểm ảnh",
+          "Phần tử nhỏ nhất trên lưới ảnh raster."
+        ],
+        [
+          "Tần số lấy mẫu",
+          "Số mẫu của tín hiệu âm thanh được ghi mỗi giây."
+        ],
+        [
+          "Độ sâu màu",
+          "Số bit dùng để biểu diễn thông tin màu cho một điểm ảnh, theo cách mã hóa đã chọn."
+        ]
+      ]
+    },
+    {
+      "title": "Thực hành với thiết bị số",
+      "facts": [
+        [
+          "Bluetooth",
+          "Kết nối không dây tầm gần, hữu ích khi ghép tai nghe với máy tính."
+        ],
+        [
+          "Sao lưu",
+          "Giữ bản sao ở nơi khác để phục hồi nếu thiết bị gốc hỏng."
+        ],
+        [
+          "Ngắt kết nối an toàn",
+          "Chờ hệ điều hành hoàn tất ghi trước khi rút thiết bị lưu trữ."
+        ]
+      ]
+    },
+    {
+      "title": "Mạng máy tính trong đời sống",
+      "facts": [
+        [
+          "LAN",
+          "Mạng kết nối các thiết bị trong phạm vi nhỏ, ví dụ phòng máy trường học."
+        ],
+        [
+          "Internet",
+          "Hệ thống kết nối nhiều mạng trên phạm vi toàn cầu."
+        ],
+        [
+          "Điện toán đám mây",
+          "Cung cấp tài nguyên tính toán hoặc lưu trữ từ xa qua mạng."
+        ]
+      ]
+    },
+    {
+      "title": "An toàn khi dùng mạng",
+      "facts": [
+        [
+          "Lừa đảo qua mạng",
+          "Thông điệp giả danh nhằm dụ người nhận tiết lộ thông tin, ví dụ mã xác thực."
+        ],
+        [
+          "Xác thực đa yếu tố",
+          "Yêu cầu hai hoặc nhiều loại bằng chứng độc lập để xác nhận danh tính."
+        ],
+        [
+          "Cập nhật phần mềm",
+          "Cài phiên bản hoặc bản vá để giảm rủi ro từ lỗi đã được sửa."
+        ]
+      ]
+    },
+    {
+      "title": "Khai thác tài nguyên trực tuyến",
+      "facts": [
+        [
+          "Từ khóa",
+          "Cụm từ mô tả thông tin cần tìm, ví dụ “điểm chuẩn 2025” kèm tên trường."
+        ],
+        [
+          "Đối chiếu nguồn",
+          "So sánh nội dung và ngày cập nhật từ những nguồn độc lập có thẩm quyền."
+        ],
+        [
+          "Giấy phép sử dụng",
+          "Điều khoản quy định người tìm được nội dung có thể dùng và chia sẻ ra sao."
+        ]
+      ]
+    },
+    {
+      "title": "Ứng xử số và bản quyền",
+      "facts": [
+        [
+          "Quyền tác giả",
+          "Quyền của tác giả hoặc chủ sở hữu đối với tác phẩm sáng tạo."
+        ],
+        [
+          "Ghi công",
+          "Nêu tác giả và nguồn theo giấy phép khi sử dụng lại nội dung."
+        ],
+        [
+          "Quyền riêng tư",
+          "Xem xét sự đồng ý trước khi đăng thông tin hoặc ảnh cá nhân của người khác."
+        ]
+      ]
+    },
+    {
+      "title": "Phần mềm thiết kế đồ họa",
+      "facts": [
+        [
+          "Đồ họa vectơ",
+          "Mô tả hình bằng đường và đối tượng hình học, dễ phóng to mà không vỡ nét."
+        ],
+        [
+          "Ảnh raster",
+          "Mô tả hình bằng lưới điểm ảnh; phóng to có thể thấy răng cưa."
+        ],
+        [
+          "SVG",
+          "Định dạng lưu đồ họa vectơ có thể chỉnh sửa."
+        ]
+      ]
+    },
+    {
+      "title": "Bổ sung đối tượng đồ họa",
+      "facts": [
+        [
+          "Màu tô",
+          "Màu phần bên trong hình, độc lập với màu đường viền."
+        ],
+        [
+          "Đường viền",
+          "Nét bao quanh đối tượng, có thể chỉnh màu và độ rộng."
+        ],
+        [
+          "Phép hợp",
+          "Kết hợp vùng của nhiều hình thành vùng gồm mọi điểm thuộc ít nhất một hình."
+        ]
+      ]
+    },
+    {
+      "title": "Đường và văn bản trong đồ họa",
+      "facts": [
+        [
+          "Nút đường",
+          "Điểm dùng để chỉnh hình dạng một đường vectơ."
+        ],
+        [
+          "Tay nắm Bézier",
+          "Điều khiển hướng và độ cong của đoạn nối giữa các nút."
+        ],
+        [
+          "Văn bản theo đường",
+          "Đặt chữ chạy dọc một đường dẫn đã vẽ."
+        ]
+      ]
+    },
+    {
+      "title": "Hoàn thiện một thiết kế",
+      "facts": [
+        [
+          "Căn lề",
+          "Đặt các phần tử thẳng hàng theo cạnh hoặc trục tham chiếu."
+        ],
+        [
+          "Phân cấp thị giác",
+          "Dùng kích thước, vị trí và độ tương phản để ưu tiên thông tin quan trọng."
+        ],
+        [
+          "Xuất ảnh",
+          "Tạo bản dùng để chia sẻ; vẫn giữ tệp nguồn để chỉnh sửa."
+        ]
+      ]
+    },
+    {
+      "title": "Ngôn ngữ bậc cao và Python",
+      "facts": [
+        [
+          "Ngôn ngữ bậc cao",
+          "Cho phép mô tả thuật toán bằng biểu thức gần với cách con người suy nghĩ."
+        ],
+        [
+          "Chế độ tương tác",
+          "Thực hiện và xem kết quả lệnh ngay sau khi nhập."
+        ],
+        [
+          "Tệp Python",
+          "Lưu các lệnh trong tệp .py để chạy lại như một chương trình."
+        ]
+      ]
+    },
+    {
+      "title": "Biến và phép gán",
+      "facts": [
+        [
+          "Biến",
+          "Tên tham chiếu tới một giá trị trong chương trình."
+        ],
+        [
+          "Phép gán",
+          "Dấu = cập nhật giá trị gắn với tên ở vế trái."
+        ],
+        [
+          "Chia lấy dư",
+          "Toán tử % cho phần dư, ví dụ 17 % 5 cho 2."
+        ]
+      ]
+    },
+    {
+      "title": "Lệnh nhập và xuất",
+      "facts": [
+        [
+          "input()",
+          "Đọc dòng nhập của người dùng và trả về xâu."
+        ],
+        [
+          "int()",
+          "Chuyển một xâu biểu diễn số nguyên thành kiểu số nguyên."
+        ],
+        [
+          "print()",
+          "Đưa giá trị ra thiết bị xuất chuẩn, thường là màn hình."
+        ]
+      ]
+    },
+    {
+      "title": "Rẽ nhánh với if",
+      "facts": [
+        [
+          "Điều kiện",
+          "Biểu thức lôgic quyết định khối lệnh nào được thực hiện."
+        ],
+        [
+          "elif",
+          "Thử một điều kiện mới khi các nhánh phía trước đều không được chọn."
+        ],
+        [
+          "Thụt lề",
+          "Trong Python, xác định các câu lệnh nằm cùng một khối."
+        ]
+      ]
+    },
+    {
+      "title": "Vòng lặp for",
+      "facts": [
+        [
+          "range(a, b)",
+          "Tạo dãy số bắt đầu ở a và dừng trước b."
+        ],
+        [
+          "Biến lặp",
+          "Nhận lần lượt từng giá trị của đối tượng được duyệt."
+        ],
+        [
+          "Biến tích lũy",
+          "Lưu kết quả trung gian, ví dụ cộng dồn tổng sau mỗi lượt."
+        ]
+      ]
+    },
+    {
+      "title": "Vòng lặp while",
+      "facts": [
+        [
+          "Kiểm tra đầu vòng",
+          "Điều kiện được kiểm tra trước thân vòng lặp, nên thân có thể không chạy lượt nào."
+        ],
+        [
+          "Cập nhật trạng thái",
+          "Thay đổi giá trị liên quan đến điều kiện để vòng lặp có thể kết thúc."
+        ],
+        [
+          "Vòng lặp vô hạn",
+          "Xảy ra khi điều kiện luôn đúng và không có cơ chế thoát."
+        ]
+      ]
+    },
+    {
+      "title": "Kiểu danh sách",
+      "facts": [
+        [
+          "Chỉ số",
+          "Vị trí của phần tử trong danh sách; phần tử đầu có chỉ số 0."
+        ],
+        [
+          "len()",
+          "Trả về số phần tử, không phải chỉ số của phần tử cuối."
+        ],
+        [
+          "Tính thay đổi",
+          "Danh sách cho phép sửa giá trị tại một vị trí hợp lệ."
+        ]
+      ]
+    },
+    {
+      "title": "Thao tác trên danh sách",
+      "facts": [
+        [
+          "append()",
+          "Thêm đúng một phần tử vào cuối danh sách."
+        ],
+        [
+          "remove()",
+          "Xóa lần xuất hiện đầu tiên của giá trị đã chỉ định nếu có."
+        ],
+        [
+          "Duyệt danh sách",
+          "Xử lí lần lượt từng giá trị, ví dụ đếm các số dương."
+        ]
+      ]
+    },
+    {
+      "title": "Xâu kí tự",
+      "facts": [
+        [
+          "Xâu",
+          "Dãy kí tự có thứ tự, lấy được kí tự theo chỉ số."
+        ],
+        [
+          "Lát cắt",
+          "Lấy một phần xâu, kết thúc trước chỉ số dừng."
+        ],
+        [
+          "Tính bất biến",
+          "Không thể gán trực tiếp kí tự mới vào một vị trí của xâu."
+        ]
+      ]
+    },
+    {
+      "title": "Thao tác với xâu",
+      "facts": [
+        [
+          "split()",
+          "Tách xâu thành danh sách các phần theo dấu phân cách."
+        ],
+        [
+          "join()",
+          "Ghép nhiều xâu bằng xâu phân cách xác định."
+        ],
+        [
+          "find()",
+          "Trả về vị trí xuất hiện đầu tiên hoặc -1 khi không tìm thấy."
+        ]
+      ]
+    },
+    {
+      "title": "Hàm trong Python",
+      "facts": [
+        [
+          "Định nghĩa hàm",
+          "Dùng def để đặt tên cho khối lệnh có thể gọi lại."
+        ],
+        [
+          "Lời gọi hàm",
+          "Thực thi thân hàm với đối số được cung cấp."
+        ],
+        [
+          "return",
+          "Kết thúc lời gọi và chuyển kết quả về nơi gọi."
+        ]
+      ]
+    },
+    {
+      "title": "Tham số và đối số",
+      "facts": [
+        [
+          "Tham số",
+          "Tên được khai báo trong phần định nghĩa của hàm."
+        ],
+        [
+          "Đối số",
+          "Giá trị hoặc biểu thức được truyền vào lúc gọi hàm."
+        ],
+        [
+          "Thứ tự vị trí",
+          "Đối số vị trí được gán cho tham số tương ứng theo thứ tự."
+        ]
+      ]
+    },
+    {
+      "title": "Phạm vi của biến",
+      "facts": [
+        [
+          "Biến cục bộ",
+          "Biến được gán trong hàm, tên đó thường chỉ có hiệu lực trong hàm."
+        ],
+        [
+          "Biến toàn cục",
+          "Tên được gán ở cấp mô đun, có thể được đọc trong hàm khi không bị che khuất."
+        ],
+        [
+          "Che khuất tên",
+          "Tên cục bộ trùng tên bên ngoài khiến trình thông dịch ưu tiên tên cục bộ trong phạm vi đó."
+        ]
+      ]
+    },
+    {
+      "title": "Lỗi chương trình thường gặp",
+      "facts": [
+        [
+          "Lỗi cú pháp",
+          "Câu lệnh vi phạm quy tắc ngôn ngữ, ví dụ quên dấu hai chấm sau if."
+        ],
+        [
+          "Lỗi khi chạy",
+          "Chương trình khởi động nhưng gặp sự cố, ví dụ chia cho 0."
+        ],
+        [
+          "Lỗi lôgic",
+          "Chương trình chạy xong nhưng kết quả không đúng yêu cầu."
+        ]
+      ]
+    },
+    {
+      "title": "Kiểm thử và gỡ lỗi",
+      "facts": [
+        [
+          "Ca kiểm thử",
+          "Đầu vào, điều kiện và kết quả mong đợi để đối chiếu khi chạy."
+        ],
+        [
+          "Giá trị biên",
+          "Giá trị nằm ngay ở hoặc gần ngưỡng làm thay đổi hành vi."
+        ],
+        [
+          "Điểm dừng",
+          "Tạm dừng khi gỡ lỗi để xem trạng thái tại một vị trí."
+        ]
+      ]
+    },
+    {
+      "title": "Thực hành viết chương trình",
+      "facts": [
+        [
+          "Đầu vào",
+          "Những giá trị mà bài toán cung cấp trước khi xử lí."
+        ],
+        [
+          "Thuật toán",
+          "Chuỗi bước có thể thực hiện để biến đầu vào thành đầu ra."
+        ],
+        [
+          "Đầu ra",
+          "Kết quả cần báo lại đúng định dạng và yêu cầu."
+        ]
+      ]
+    },
+    {
+      "title": "Ôn tập lập trình Python",
+      "facts": [
+        [
+          "Phân rã",
+          "Chia bài toán thành việc nhỏ như nhập, xử lí và xuất kết quả."
+        ],
+        [
+          "Tái sử dụng hàm",
+          "Gọi lại một khối xử lí đã kiểm thử từ nhiều chỗ."
+        ],
+        [
+          "Đối chiếu thủ công",
+          "Tính thử bằng tay trên dữ liệu nhỏ để kiểm tra kết quả chương trình."
+        ]
+      ]
+    },
+    {
+      "title": "Nghề thiết kế đồ họa máy tính",
+      "facts": [
+        [
+          "Bản mô tả thiết kế",
+          "Tài liệu nêu mục tiêu, đối tượng xem và ràng buộc của sản phẩm."
+        ],
+        [
+          "Hồ sơ năng lực",
+          "Tập hợp sản phẩm đã làm kèm giải thích vai trò và quy trình."
+        ],
+        [
+          "Quy trình phản hồi",
+          "Trình bày bản nháp rồi điều chỉnh dựa trên góp ý có căn cứ."
+        ]
+      ]
+    },
+    {
+      "title": "Nghề phát triển phần mềm",
+      "facts": [
+        [
+          "Phân tích yêu cầu",
+          "Làm rõ nhu cầu và tiêu chí nghiệm thu trước khi triển khai."
+        ],
+        [
+          "Kiểm thử phần mềm",
+          "Đối chiếu hành vi của sản phẩm với yêu cầu trong các tình huống khác nhau."
+        ],
+        [
+          "Bảo trì",
+          "Cải tiến hoặc sửa lỗi hệ thống sau khi đưa vào sử dụng."
+        ]
+      ]
+    }
+  ],
+  "11": [
+    {
+      "title": "Hệ điều hành",
+      "facts": [
+        [
+          "Quản lí tiến trình",
+          "Điều phối các chương trình đang chạy và phân thời gian xử lí."
+        ],
+        [
+          "Quản lí tệp",
+          "Tổ chức tệp, thư mục và hoạt động đọc ghi trên thiết bị lưu trữ."
+        ],
+        [
+          "Trình điều khiển",
+          "Giúp hệ điều hành giao tiếp với thiết bị phần cứng cụ thể."
+        ]
+      ]
+    },
+    {
+      "title": "Thực hành sử dụng hệ điều hành",
+      "facts": [
+        [
+          "Thư mục",
+          "Tổ chức tệp thành nhóm để lưu và tìm nhanh."
+        ],
+        [
+          "Quyền tệp",
+          "Giới hạn người được đọc, sửa hoặc thực thi tệp."
+        ],
+        [
+          "Theo dõi tài nguyên",
+          "Quan sát CPU, bộ nhớ hoặc đĩa để tìm tác vụ làm máy chậm."
+        ]
+      ]
+    },
+    {
+      "title": "Phần mềm nguồn mở và ứng dụng web",
+      "facts": [
+        [
+          "Mã nguồn mở",
+          "Cho phép tiếp cận mã nguồn và sử dụng theo điều khoản của giấy phép."
+        ],
+        [
+          "Ứng dụng web",
+          "Thường được sử dụng qua trình duyệt, có thể lưu dữ liệu trên máy chủ."
+        ],
+        [
+          "Giấy phép phần mềm",
+          "Nêu điều kiện dùng, sửa đổi và phân phối phần mềm."
+        ]
+      ]
+    },
+    {
+      "title": "Bên trong máy tính",
+      "facts": [
+        [
+          "CPU",
+          "Thực hiện lệnh của chương trình và điều phối các phép xử lí."
+        ],
+        [
+          "RAM",
+          "Lưu dữ liệu đang dùng, thường mất nội dung khi mất điện."
+        ],
+        [
+          "SSD",
+          "Lưu trữ dữ liệu lâu dài bằng bộ nhớ bán dẫn."
+        ]
+      ]
+    },
+    {
+      "title": "Kết nối máy tính với thiết bị số",
+      "facts": [
+        [
+          "USB",
+          "Chuẩn kết nối thường dùng cho thiết bị ngoại vi và truyền dữ liệu."
+        ],
+        [
+          "HDMI",
+          "Truyền hình ảnh và âm thanh số đến màn hình tương thích."
+        ],
+        [
+          "Ghép nối",
+          "Xác nhận một thiết bị không dây để thiết lập kết nối được phép."
+        ]
+      ]
+    },
+    {
+      "title": "Lưu trữ và chia sẻ tệp trực tuyến",
+      "facts": [
+        [
+          "Đồng bộ hóa",
+          "Cập nhật những bản sao đang làm việc để phản ánh thay đổi."
+        ],
+        [
+          "Quyền chỉ xem",
+          "Cho người được cấp quyền đọc nội dung nhưng không sửa trực tiếp."
+        ],
+        [
+          "Thu hồi truy cập",
+          "Bỏ quyền chia sẻ khi tài khoản không còn cần dùng tệp."
+        ]
+      ]
+    },
+    {
+      "title": "Tìm kiếm thông tin nâng cao",
+      "facts": [
+        [
+          "Ngoặc kép",
+          "Thường yêu cầu công cụ tìm đúng một cụm từ."
+        ],
+        [
+          "site:",
+          "Toán tử giới hạn kết quả trong một tên miền nhất định ở công cụ hỗ trợ."
+        ],
+        [
+          "Tiêu chí nguồn",
+          "Xem tác giả, mục đích và thời điểm cập nhật trước khi tin kết quả."
+        ]
+      ]
+    },
+    {
+      "title": "Thư điện tử và mạng xã hội",
+      "facts": [
+        [
+          "BCC",
+          "Gửi bản sao mà người nhận khác không thấy địa chỉ trong trường này."
+        ],
+        [
+          "Bộ lọc thư",
+          "Sắp xếp thư tự động theo tiêu chí như người gửi hoặc tiêu đề."
+        ],
+        [
+          "Thiết lập đối tượng xem",
+          "Chọn ai có thể xem một bài đăng hoặc thông tin hồ sơ."
+        ]
+      ]
+    },
+    {
+      "title": "Giao tiếp an toàn trực tuyến",
+      "facts": [
+        [
+          "Xác minh độc lập",
+          "Kiểm tra yêu cầu nhạy cảm qua kênh chính thức khác trước khi làm theo."
+        ],
+        [
+          "Báo cáo nội dung",
+          "Gửi thông tin về hành vi vi phạm cho nền tảng hoặc người có trách nhiệm."
+        ],
+        [
+          "Dấu vết số",
+          "Thông tin có thể còn lại từ việc đăng bài, chia sẻ và tương tác trực tuyến."
+        ]
+      ]
+    },
+    {
+      "title": "Dữ liệu phục vụ quản lí",
+      "facts": [
+        [
+          "Cập nhật dữ liệu",
+          "Thêm, sửa hoặc xóa bản ghi để phản ánh tình trạng thực tế."
+        ],
+        [
+          "Truy xuất dữ liệu",
+          "Lấy thông tin theo tiêu chí để giải quyết một câu hỏi quản lí."
+        ],
+        [
+          "Tổng hợp",
+          "Chuyển nhiều bản ghi thành chỉ số, ví dụ tổng số thiết bị theo phòng."
+        ]
+      ]
+    },
+    {
+      "title": "Cơ sở dữ liệu",
+      "facts": [
+        [
+          "Tính cấu trúc",
+          "Dữ liệu được tổ chức theo quy tắc, ví dụ danh mục có mã và tên."
+        ],
+        [
+          "Tính nhất quán",
+          "Các thông tin liên quan không mâu thuẫn sau khi cập nhật."
+        ],
+        [
+          "Tính độc lập dữ liệu",
+          "Hạn chế việc phải viết lại ứng dụng khi thay đổi cách lưu trữ vật lí."
+        ]
+      ]
+    },
+    {
+      "title": "Hệ quản trị và hệ cơ sở dữ liệu",
+      "facts": [
+        [
+          "Hệ quản trị CSDL",
+          "Phần mềm hỗ trợ tạo, truy vấn và quản lí dữ liệu có tổ chức."
+        ],
+        [
+          "Hệ cơ sở dữ liệu",
+          "Kết hợp dữ liệu, hệ quản trị và ứng dụng khai thác liên quan."
+        ],
+        [
+          "Kiểm soát truy cập",
+          "Quy định tài khoản nào được xem hoặc cập nhật các tài nguyên."
+        ]
+      ]
+    },
+    {
+      "title": "Cơ sở dữ liệu quan hệ",
+      "facts": [
+        [
+          "Bản ghi",
+          "Một hàng gồm thông tin về một đối tượng trong bảng."
+        ],
+        [
+          "Trường",
+          "Một cột thể hiện thuộc tính cùng kiểu dữ liệu của nhiều bản ghi."
+        ],
+        [
+          "Khóa chính",
+          "Xác định duy nhất bản ghi và không nhận giá trị rỗng."
+        ]
+      ]
+    },
+    {
+      "title": "Truy vấn bằng SQL",
+      "facts": [
+        [
+          "SELECT",
+          "Chọn cột cần trả về từ truy vấn."
+        ],
+        [
+          "WHERE",
+          "Chỉ giữ những hàng thỏa điều kiện."
+        ],
+        [
+          "ORDER BY",
+          "Sắp thứ tự kết quả theo cột hoặc biểu thức được chỉ định."
+        ]
+      ]
+    },
+    {
+      "title": "An toàn cơ sở dữ liệu",
+      "facts": [
+        [
+          "Đặc quyền tối thiểu",
+          "Cấp đúng những quyền cần để thực hiện nhiệm vụ."
+        ],
+        [
+          "Bản sao dự phòng",
+          "Giữ bản dữ liệu có thể phục hồi khi dữ liệu vận hành bị mất."
+        ],
+        [
+          "Nhật kí truy cập",
+          "Ghi lại thao tác để có thể truy vết sự cố."
+        ]
+      ]
+    },
+    {
+      "title": "Công việc quản trị cơ sở dữ liệu",
+      "facts": [
+        [
+          "Giám sát hệ thống",
+          "Theo dõi độ sẵn sàng, dung lượng và hiệu năng."
+        ],
+        [
+          "Kế hoạch phục hồi",
+          "Xác định các bước khôi phục dữ liệu khi có sự cố."
+        ],
+        [
+          "Quản lí tài khoản",
+          "Cấp, điều chỉnh và thu hồi quyền theo công việc."
+        ]
+      ]
+    },
+    {
+      "title": "Quản trị cơ sở dữ liệu trên máy tính",
+      "facts": [
+        [
+          "Máy chủ CSDL",
+          "Tiếp nhận yêu cầu kết nối và xử lí truy vấn."
+        ],
+        [
+          "Công cụ khách",
+          "Gửi lệnh hoặc hiển thị dữ liệu từ hệ quản trị."
+        ],
+        [
+          "Kết nối CSDL",
+          "Sử dụng thông tin máy chủ, cổng và thông tin xác thực phù hợp."
+        ]
+      ]
+    },
+    {
+      "title": "Xác định cấu trúc bảng và trường khóa",
+      "facts": [
+        [
+          "Kiểu cột",
+          "Chọn kiểu phù hợp với miền giá trị, ví dụ ngày cho ngày mượn."
+        ],
+        [
+          "Mã định danh",
+          "Dùng giá trị ổn định để phân biệt các đối tượng trùng tên."
+        ],
+        [
+          "Khóa ghép",
+          "Kết hợp nhiều trường để nhận diện duy nhất một hàng."
+        ]
+      ]
+    },
+    {
+      "title": "Tạo cơ sở dữ liệu và bảng",
+      "facts": [
+        [
+          "CREATE DATABASE",
+          "Tạo một cơ sở dữ liệu khi hệ quản trị hỗ trợ lệnh này."
+        ],
+        [
+          "CREATE TABLE",
+          "Tạo bảng với cột, kiểu và các ràng buộc."
+        ],
+        [
+          "NOT NULL",
+          "Yêu cầu trường phải có giá trị ở mọi bản ghi."
+        ]
+      ]
+    },
+    {
+      "title": "Tạo bảng có khóa ngoài",
+      "facts": [
+        [
+          "Khóa ngoài",
+          "Liên kết giá trị với khóa có thể tham chiếu của bảng cha."
+        ],
+        [
+          "Toàn vẹn tham chiếu",
+          "Ngăn quan hệ tham chiếu trỏ đến bản ghi không tồn tại."
+        ],
+        [
+          "Tạo bảng cha trước",
+          "Giúp ràng buộc của bảng con có đích tham chiếu khi được thiết lập."
+        ]
+      ]
+    },
+    {
+      "title": "Cập nhật và truy vấn một bảng",
+      "facts": [
+        [
+          "INSERT",
+          "Thêm bản ghi mới vào bảng."
+        ],
+        [
+          "UPDATE",
+          "Sửa giá trị của bản ghi; điều kiện WHERE xác định phạm vi."
+        ],
+        [
+          "DELETE",
+          "Xóa các bản ghi thỏa điều kiện; bỏ WHERE có thể xóa toàn bảng."
+        ]
+      ]
+    },
+    {
+      "title": "Cập nhật dữ liệu có tham chiếu",
+      "facts": [
+        [
+          "Thêm bản ghi con",
+          "Đòi hỏi giá trị tham chiếu hợp lệ nếu khóa ngoài được áp dụng."
+        ],
+        [
+          "Xóa bản ghi cha",
+          "Có thể bị từ chối nếu còn bản ghi con và ràng buộc chặn thao tác."
+        ],
+        [
+          "Giao dịch",
+          "Gom thao tác liên quan để xác nhận toàn bộ hoặc hoàn tác khi lỗi."
+        ]
+      ]
+    },
+    {
+      "title": "Truy xuất dữ liệu qua liên kết bảng",
+      "facts": [
+        [
+          "INNER JOIN",
+          "Trả về những cặp hàng ghép được theo điều kiện."
+        ],
+        [
+          "LEFT JOIN",
+          "Giữ hàng phía trái kể cả khi phía phải không có hàng khớp."
+        ],
+        [
+          "Điều kiện ON",
+          "Mô tả cách ghép hàng, thường so sánh khóa chính với khóa ngoài."
+        ]
+      ]
+    },
+    {
+      "title": "Thực hành sao lưu dữ liệu",
+      "facts": [
+        [
+          "Sao lưu logic",
+          "Xuất dữ liệu và cấu trúc dưới dạng hệ quản trị có thể nhập lại."
+        ],
+        [
+          "Phục hồi thử",
+          "Nhập bản sao vào môi trường riêng và đối chiếu dữ liệu mẫu."
+        ],
+        [
+          "Lịch sao lưu",
+          "Cân đối tần suất sao lưu với mức mất dữ liệu có thể chấp nhận."
+        ]
+      ]
+    },
+    {
+      "title": "Phần mềm chỉnh sửa ảnh",
+      "facts": [
+        [
+          "Lớp ảnh",
+          "Cho phép thao tác riêng từng phần của ảnh ghép."
+        ],
+        [
+          "Độ phân giải ảnh",
+          "Số lượng điểm ảnh theo chiều rộng và chiều cao."
+        ],
+        [
+          "Tệp dự án",
+          "Lưu lớp và trạng thái chỉnh sửa để tiếp tục xử lí."
+        ]
+      ]
+    },
+    {
+      "title": "Tinh chỉnh màu sắc và vùng chọn",
+      "facts": [
+        [
+          "Vùng chọn",
+          "Giới hạn khu vực chịu tác động bởi thao tác chỉnh sửa."
+        ],
+        [
+          "Cân bằng màu",
+          "Điều chỉnh tương quan giữa các thành phần màu để sửa ám màu."
+        ],
+        [
+          "Làm mềm biên",
+          "Giảm độ gắt ở ranh giới vùng chỉnh."
+        ]
+      ]
+    },
+    {
+      "title": "Công cụ vẽ và chỉnh sửa ảnh",
+      "facts": [
+        [
+          "Cọ vẽ",
+          "Tô trực tiếp với kích cỡ, nét và độ trong suốt đã chọn."
+        ],
+        [
+          "Sao chép vùng ảnh",
+          "Lấy mẫu điểm ảnh từ vùng này để tái tạo ở vùng khác."
+        ],
+        [
+          "Độ trong suốt",
+          "Quyết định mức nhìn xuyên qua điểm ảnh hoặc lớp."
+        ]
+      ]
+    },
+    {
+      "title": "Tạo ảnh động",
+      "facts": [
+        [
+          "Khung hình",
+          "Một trạng thái của ảnh xuất hiện tại một thời điểm."
+        ],
+        [
+          "Thời lượng khung",
+          "Quyết định khung hình tồn tại bao lâu trước khi chuyển."
+        ],
+        [
+          "Vòng lặp",
+          "Điều khiển việc hoạt ảnh tự chạy lại từ đầu."
+        ]
+      ]
+    },
+    {
+      "title": "Khám phá phần mềm làm phim",
+      "facts": [
+        [
+          "Dòng thời gian",
+          "Sắp đoạn hình và âm thanh theo thứ tự thời gian."
+        ],
+        [
+          "Tư liệu nguồn",
+          "Tệp ảnh, âm thanh hay video được nhập vào dự án."
+        ],
+        [
+          "Xem trước",
+          "Kiểm tra nhịp dựng và các điểm chuyển trước khi xuất."
+        ]
+      ]
+    },
+    {
+      "title": "Biên tập phim",
+      "facts": [
+        [
+          "Cắt đoạn",
+          "Loại phần thừa hoặc tách một clip ở mốc thời gian xác định."
+        ],
+        [
+          "Chuyển cảnh",
+          "Tạo cách nối hai đoạn để diễn tiến dễ theo dõi."
+        ],
+        [
+          "Xuất video",
+          "Kết xuất thành tệp đáp ứng về độ phân giải và khả năng phát."
+        ]
+      ]
+    },
+    {
+      "title": "Thực hành tạo phim hoạt hình",
+      "facts": [
+        [
+          "Kịch bản phân cảnh",
+          "Lập trình tự hình ảnh, hành động và thời gian trước khi dựng."
+        ],
+        [
+          "Khung khóa",
+          "Mốc xác định thuộc tính như vị trí để xây dựng chuyển động theo thời gian."
+        ],
+        [
+          "Phối âm",
+          "Điều chỉnh mức và thời điểm âm thanh để hỗ trợ nội dung hình."
+        ]
+      ]
+    }
+  ]
+}

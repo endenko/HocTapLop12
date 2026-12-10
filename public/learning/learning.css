@@ -1,0 +1,9 @@
+.learning-page .lesson-list{display:grid}.learning-page .lesson-row{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding:12px 2px;color:var(--ink);text-decoration:none}
+.learning-page .lesson-row:hover h3{color:var(--brand)}.learning-page .lesson-row .badge{white-space:nowrap}
+.learning-page p,.learning-page li,.learning-page .material-body{overflow-wrap:anywhere}.learning-page ul,.learning-page ol{padding-left:24px;margin:0}
+.learning-page pre{padding:15px;background:#182e48;color:#edf6ff;overflow:auto;border-radius:8px}
+.learning-page .material-body{white-space:pre-line}.learning-page .options{border:0;margin:0;padding:0;display:grid;gap:8px;min-width:0}
+.learning-page legend{font-weight:600;line-height:1.65;padding:0;margin:8px 0 15px}.learning-page .option{display:flex;align-items:center;gap:10px;min-height:46px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer}
+.learning-page .option:has(input:checked){background:var(--tint);border-color:var(--brand)}.learning-page .option input{accent-color:var(--brand);width:17px;height:17px;flex:none}
+.learning-page .tf-part{display:grid;gap:8px;padding:10px 0;border-top:1px solid var(--line)}.learning-page .finish-score{font-size:34px;font-weight:700;color:var(--brand-2)}
+.learning-page .review-item{border-bottom:1px solid var(--line);padding-bottom:8px}.learning-page canvas{width:min(380px,100%);height:auto}
